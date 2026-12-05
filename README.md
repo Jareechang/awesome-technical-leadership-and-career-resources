@@ -57,6 +57,7 @@
 - 📝 [Cold Sourcing](https://lethain.com/cold-sourcing/) by Will Larson
 - 📝 [Up or out: solving the it turnover crisis](http://thedailywtf.com/articles/Up-or-Out-Solving-the-IT-Turnover-Crisis) by Alex Papadimoulis
 - 🐦 [12 Things your manager might not be telling you](https://twitter.com/LBacaj/status/1478241311392108545)
+- 📊 [Global Relocation & Salary Parity Dataset (36 Global Hubs, CC-BY-4.0)](https://github.com/Tivrin/global-relocation-and-salary-parity-2026)
 
 
 ### A different perspective
